@@ -1,0 +1,8 @@
+
+{
+  "name": "MedToken SaaS - Clinic Appointment System",
+  "description": "A comprehensive multi-clinic SaaS platform for digital token management, allowing patients to book appointments remotely and clinics to manage queues efficiently.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
